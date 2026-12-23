@@ -1,16 +1,13 @@
-## Hi there 👋
+# Greetings, I'm MichelleLopezBS17
 
-<!--
-**MichelleLopezBS17/MichelleLopezBS17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security researcher · Swedish, Bulgarian & a bit of Croatian
 
-Here are some ideas to get you started:
+Yo! Product engineer • sci-fi novels • TypeScript & Next.js
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**These days:** Learning Python and Scala; Exploring distributed systems.
+
+**Quick intro:** Security researcher · Perl.
+
+**Things I'm into:** side projects and self-hosting
+
+Cheers!
